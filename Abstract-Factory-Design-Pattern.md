@@ -1,0 +1,1 @@
+We have one abstract factory and two "real" factories. CocaCola and Pepsi. Based on polymorphic behavior we can initialize one of the real factories. 
